@@ -16,7 +16,7 @@ jobs:
       # to suppress the deprecation warning until upstream publishes a fix.
       FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
     steps:
-      - uses: googleapis/release-please-action@16a9c90856f42705d54a6fda1823352bdc62cf38 # v4.4.0
+      - uses: googleapis/release-please-action@551209b7dd10cb61b2fbcdce28aa097d1e689759 # v5.0.3
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           config-file: .release-please-config.json
